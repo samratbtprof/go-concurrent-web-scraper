@@ -1,0 +1,9 @@
+{
+  "worker_count": 5,
+  "request_timeout_seconds": 15,
+  "max_retries": 3,
+  "per_host_request_interval_seconds": 1,
+  "user_agent": "GoConcurrentWebScraper/1.0",
+  "output_format": "json",
+  "output_destination": "stdout"
+}
