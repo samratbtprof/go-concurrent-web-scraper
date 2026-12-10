@@ -1,0 +1,43 @@
+# Go binaries and build outputs
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Coverage and profiling outputs
+coverage.out
+coverage.html
+*.prof
+*.pprof
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+configs/config.local.json
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
